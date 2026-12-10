@@ -1,0 +1,22 @@
+<!Doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Practice Studio</title>
+  </head>
+  <body>
+    <header>
+      <div>&lt;/&gt;</div>
+      <h1>Code Practice Studio</h1>
+      <p>Your reference on the left. Your practice on the right.</p>
+      <span>Checking editor.......</span>
+      <button>+New workspace</button>
+    </header>
+    <main>
+      <label>Workspace
+        <select></select>
+      </label>
+    </main>
+  </body>
+</html>
